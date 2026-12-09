@@ -1,0 +1,70 @@
+/* Pizza Time 321 design tokens. Usage rules: DESIGN.md */
+:root {
+  color-scheme: dark;
+
+  /* Surfaces */
+  --bg-canvas: #111111;
+  --bg-surface: #1A1A1A;
+  --bg-elevated: #222222;
+  --border-subtle: #2E2E2E;   /* decorative rules only */
+  --border-control: #77736A;  /* inputs and buttons: 3:1 minimum */
+
+  /* Ink */
+  --ink-primary: #F5F2EB;
+  --ink-muted: #B8B3A8;
+  --ink-on-highlight: #111111;
+
+  /* Accents */
+  --accent-crimson: #C81E1E;       /* fill or rule, never text colour */
+  --accent-crimson-hover: #A61717;
+  --highlight-delivery: #FACC15;   /* DERGESA FALAS and call CTA only */
+
+  /* Type families */
+  --font-display: 'Alfa Slab One', Georgia, serif;
+  --font-heading: 'Barlow Condensed', sans-serif;
+  --font-body: 'Plus Jakarta Sans', system-ui, sans-serif;
+  --font-script: 'Caveat', cursive;
+
+  /* Type scale */
+  --text-sm: 0.875rem;
+  --text-md: 1rem;
+  --text-lg: 1.25rem;
+  --text-xl: 1.75rem;
+  --text-2xl: clamp(2rem, 6vw, 3rem);
+
+  --weight-regular: 400;
+  --weight-medium: 600;
+  --weight-bold: 700;
+
+  --leading-tight: 1.15;
+  --leading-body: 1.45;
+
+  /* Spacing, 4px base */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-12: 3rem;
+
+  /* Layout */
+  --measure-menu: 60rem;
+  --number-column: 1.75rem;
+  --price-column: 4.25rem;
+  --nav-height: 3.75rem;
+  --call-bar-height: 3rem;
+  --tap-target: 2.75rem;
+  --radius-pill: 0.25rem;
+  --leader: 2px dotted var(--border-control);
+  --focus-ring: 2px solid var(--ink-primary);
+
+  /* Motion */
+  --duration-ui: 150ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --duration-ui: 0ms;
+  }
+}

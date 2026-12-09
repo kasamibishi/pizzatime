@@ -1,0 +1,489 @@
+/* Layout and components. Values come from design-tokens.css. */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+html {
+  scroll-padding-top: var(--nav-height);
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--bg-canvas);
+  color: var(--ink-primary);
+  font-family: var(--font-body);
+  font-size: var(--text-md);
+  line-height: var(--leading-body);
+}
+
+h1,
+h2,
+p,
+ul {
+  margin: 0;
+}
+
+ul {
+  padding: 0;
+  list-style: none;
+}
+
+a {
+  color: inherit;
+}
+
+button,
+input {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: 2px;
+}
+
+.wrap {
+  width: 100%;
+  max-width: var(--measure-menu);
+  margin-inline: auto;
+  padding-inline: var(--space-4);
+}
+
+.sprite {
+  position: absolute;
+  width: 0;
+  height: 0;
+}
+
+.icon {
+  flex: none;
+  width: 1.25rem;
+  height: 1.25rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* Masthead */
+.masthead {
+  background: var(--bg-surface);
+}
+
+.masthead-inner {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  padding-block: var(--space-4);
+}
+
+.emblem {
+  flex: none;
+  width: 6rem;
+  height: auto;
+  border-radius: 50%;
+}
+
+.masthead-title {
+  flex: 1;
+  min-width: 0;
+}
+
+.wordmark {
+  font-family: var(--font-display);
+  font-size: var(--text-2xl);
+  font-weight: var(--weight-regular);
+  line-height: var(--leading-tight);
+  text-wrap: balance;
+}
+
+.script {
+  font-family: var(--font-script);
+  font-size: var(--text-xl);
+  font-weight: var(--weight-bold);
+  line-height: var(--leading-tight);
+}
+
+/* Call to action */
+.call-cta,
+.call-bar {
+  background: var(--highlight-delivery);
+  color: var(--ink-on-highlight);
+  font-weight: var(--weight-bold);
+  font-variant-numeric: tabular-nums;
+  text-decoration: none;
+}
+
+/* Wide screens only: phones use the sticky call bar */
+.call-cta {
+  display: none;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-2) var(--space-4);
+  border-radius: var(--radius-pill);
+}
+
+.call-cta-text {
+  display: grid;
+}
+
+.call-cta-label {
+  font-family: var(--font-heading);
+  font-size: var(--text-lg);
+  line-height: var(--leading-tight);
+}
+
+.call-cta-number {
+  font-size: var(--text-lg);
+  line-height: var(--leading-tight);
+  white-space: nowrap;
+}
+
+.call-bar {
+  position: fixed;
+  inset: auto 0 0;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  min-height: var(--call-bar-height);
+  padding: var(--space-2) var(--space-4) calc(var(--space-2) + env(safe-area-inset-bottom));
+  font-size: var(--text-sm);
+}
+
+/* Category nav */
+.category-nav {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  height: var(--nav-height);
+  background: var(--bg-surface);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.category-list {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  height: 100%;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.category-tab {
+  flex: none;
+  min-height: var(--tap-target);
+  padding-inline: var(--space-3);
+  background: transparent;
+  border: 1px solid var(--border-control);
+  border-radius: var(--radius-pill);
+  font-family: var(--font-heading);
+  font-size: var(--text-lg);
+  font-weight: var(--weight-bold);
+  text-transform: uppercase;
+  transition: background-color var(--duration-ui);
+}
+
+.category-tab:focus-visible {
+  outline-offset: -4px;
+}
+
+.category-tab[aria-pressed="true"] {
+  background: var(--accent-crimson);
+  border-color: var(--accent-crimson);
+}
+
+/* Search */
+main {
+  min-height: 60vh;
+}
+
+.search {
+  position: relative;
+  margin-top: var(--space-4);
+}
+
+.search input {
+  width: 100%;
+  min-height: var(--tap-target);
+  padding-inline: var(--space-12);
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-control);
+  border-radius: var(--radius-pill);
+  text-overflow: ellipsis;
+}
+
+.search input::placeholder {
+  color: var(--ink-muted);
+}
+
+.search input::-webkit-search-cancel-button {
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.search-icon {
+  position: absolute;
+  top: 50%;
+  left: var(--space-4);
+  translate: 0 -50%;
+  color: var(--ink-muted);
+  pointer-events: none;
+}
+
+.search-clear {
+  position: absolute;
+  inset: 0 0 0 auto;
+  display: grid;
+  place-items: center;
+  width: var(--tap-target);
+  padding: 0;
+  background: transparent;
+  border: 0;
+}
+
+/* Section titles: the red brush label from the printed menu */
+.menu-section {
+  padding-top: var(--space-8);
+}
+
+.section-title {
+  margin-bottom: var(--space-3);
+  font-family: var(--font-heading);
+  font-size: var(--text-xl);
+  font-weight: var(--weight-bold);
+  line-height: var(--leading-tight);
+  text-transform: uppercase;
+}
+
+.section-title span {
+  display: inline-block;
+  padding: var(--space-1) var(--space-6) var(--space-1) var(--space-3);
+  background: var(--accent-crimson);
+  clip-path: polygon(1% 8%, 22% 0, 61% 6%, 100% 0, 95% 34%, 99% 58%, 93% 96%, 58% 92%, 24% 100%, 0 90%, 3% 52%);
+}
+
+/* Pizza table */
+.pizza-table,
+.pizza-table [role="rowgroup"] {
+  display: block;
+}
+
+.pizza-row {
+  display: grid;
+  grid-template-columns: var(--number-column) minmax(0, 1fr) var(--price-column) var(--price-column);
+  grid-template-areas:
+    "number name s m"
+    ". ingredients ingredients ingredients";
+  column-gap: var(--space-2);
+  align-items: baseline;
+  padding-block: var(--space-3);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.pizza-head {
+  position: sticky;
+  top: var(--nav-height);
+  z-index: 1;
+  background: var(--bg-canvas);
+}
+
+.pizza-head .pizza-row {
+  padding-block: var(--space-2);
+  border-bottom-color: var(--border-control);
+  color: var(--ink-muted);
+  font-family: var(--font-heading);
+  font-size: var(--text-sm);
+  font-weight: var(--weight-medium);
+  line-height: var(--leading-tight);
+  text-transform: uppercase;
+}
+
+.cell-number {
+  grid-area: number;
+}
+
+.cell-name {
+  grid-area: name;
+}
+
+.cell-ingredients {
+  grid-area: ingredients;
+}
+
+.cell-s {
+  grid-area: s;
+}
+
+.cell-m {
+  grid-area: m;
+}
+
+.cell-s,
+.cell-m {
+  text-align: center;
+  white-space: nowrap;
+}
+
+.price-pill {
+  display: block;
+  padding-block: var(--space-1);
+  background: var(--accent-crimson);
+  border-radius: var(--radius-pill);
+  font-size: var(--text-sm);
+  font-weight: var(--weight-bold);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Shared item text */
+.item-number {
+  color: var(--ink-muted);
+  font-size: var(--text-sm);
+  font-variant-numeric: tabular-nums;
+}
+
+.item-name {
+  font-family: var(--font-heading);
+  font-size: var(--text-lg);
+  font-weight: var(--weight-bold);
+  line-height: var(--leading-tight);
+  text-transform: uppercase;
+}
+
+.item-ingredients {
+  color: var(--ink-muted);
+  font-size: var(--text-sm);
+}
+
+.leader {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-2);
+}
+
+.leader::after {
+  content: "";
+  flex: 1;
+  border-bottom: var(--leader);
+}
+
+/* Stacked under the name on phones, so no leader there */
+.cell-ingredients.leader::after {
+  display: none;
+}
+
+/* Single-price lists */
+.item {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  column-gap: var(--space-2);
+  align-items: baseline;
+  padding-block: var(--space-3);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.numbered .item {
+  grid-template-columns: var(--number-column) minmax(0, 1fr) auto;
+}
+
+.item-price {
+  font-weight: var(--weight-bold);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.numbered .item-ingredients {
+  grid-column: 2 / -1;
+}
+
+/* Notices and footer */
+.notice {
+  display: grid;
+  justify-items: start;
+  gap: var(--space-3);
+  margin-top: var(--space-6);
+  padding: var(--space-4);
+  background: var(--bg-elevated);
+}
+
+.text-button {
+  min-height: var(--tap-target);
+  padding-inline: var(--space-4);
+  background: transparent;
+  border: 1px solid var(--border-control);
+  border-radius: var(--radius-pill);
+}
+
+.footer {
+  display: grid;
+  justify-items: center;
+  gap: var(--space-3);
+  padding-block: var(--space-12) calc(var(--space-8) + var(--call-bar-height) + env(safe-area-inset-bottom));
+}
+
+@media (hover: hover) {
+  .pizza-table [role="rowgroup"]:not(.pizza-head) .pizza-row:hover,
+  .item:hover {
+    background: var(--bg-surface);
+  }
+
+  .category-tab:hover,
+  .text-button:hover {
+    background: var(--bg-elevated);
+  }
+
+  .category-tab[aria-pressed="true"]:hover {
+    background: var(--accent-crimson-hover);
+  }
+}
+
+@media (min-width: 48rem) {
+  .emblem {
+    width: 9rem;
+  }
+
+  .call-cta {
+    display: inline-flex;
+  }
+
+  .call-bar {
+    display: none;
+  }
+
+  .footer {
+    padding-bottom: var(--space-12);
+  }
+
+  .pizza-row {
+    grid-template-columns: var(--number-column) 12rem minmax(0, 1fr) var(--price-column) var(--price-column);
+    grid-template-areas: "number name ingredients s m";
+    column-gap: var(--space-3);
+  }
+
+  .cell-ingredients.leader::after {
+    display: block;
+  }
+}

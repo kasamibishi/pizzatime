@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "currency": "EUR",
+  "brand": {
+    "name": "PIZZA TIME 321",
+    "tagline": "Shija që na bashkon!",
+    "deliveryBanner": "DERGESA FALAS",
+    "callout": "Porosit tani!",
+    "phone": { "display": "048 401 206", "href": "tel:048401206" },
+    "logo": { "src": "assets/logo.png", "width": 774, "height": 769 }
+  },
+  "categories": [
+    {
+      "id": "pizza",
+      "title": "Pizza",
+      "columnHeaders": { "number": "Nr.", "name": "Pizza", "ingredients": "Përbërësit" },
+      "variants": [
+        { "id": "s", "label": "Pizza S" },
+        { "id": "m", "label": "Pizza M" }
+      ],
+      "items": [
+        { "id": "pizza-margarita", "displayNumber": "1.", "name": "Margarita", "ingredients": "Sos i kuq, kashkavall", "searchTerms": [], "prices": [{ "variantId": "s", "cents": 250, "display": "2.50 €" }, { "variantId": "m", "cents": 400, "display": "4.00 €" }] },
+        { "id": "pizza-salam", "displayNumber": "2.", "name": "Salam", "ingredients": "Sos i kuq, kashkavall, sallamë", "searchTerms": ["sallam"], "prices": [{ "variantId": "s", "cents": 300, "display": "3.00 €" }, { "variantId": "m", "cents": 450, "display": "4.50 €" }] },
+        { "id": "pizza-proshute", "displayNumber": "3.", "name": "Proshutë", "ingredients": "Sos i kuq, kashkavall, përshutë", "searchTerms": [], "prices": [{ "variantId": "s", "cents": 300, "display": "3.00 €" }, { "variantId": "m", "cents": 450, "display": "4.50 €" }] },
+        { "id": "pizza-suxhuk", "displayNumber": "4.", "name": "Suxhuk", "ingredients": "Sos i kuq, kashkavall, suxhuk", "searchTerms": [], "prices": [{ "variantId": "s", "cents": 300, "display": "3.00 €" }, { "variantId": "m", "cents": 450, "display": "4.50 €" }] },
+        { "id": "pizza-tuna", "displayNumber": "5.", "name": "Tuna", "ingredients": "Sos i kuq, kashkavall, tuna", "searchTerms": ["ton"], "prices": [{ "variantId": "s", "cents": 350, "display": "3.50 €" }, { "variantId": "m", "cents": 500, "display": "5.00 €" }] },
+        { "id": "pizza-kapricoza", "displayNumber": "6.", "name": "Kapriçoza", "ingredients": "Sos i kuq, kashkavall, përshutë, kërpudha", "searchTerms": ["proshutë"], "prices": [{ "variantId": "s", "cents": 350, "display": "3.50 €" }, { "variantId": "m", "cents": 500, "display": "5.00 €" }] },
+        { "id": "pizza-diavola", "displayNumber": "7.", "name": "Diavola", "ingredients": "Sos i kuq, kashkavall, sallam djegës, speca djegës", "searchTerms": ["salam"], "prices": [{ "variantId": "s", "cents": 350, "display": "3.50 €" }, { "variantId": "m", "cents": 500, "display": "5.00 €" }] },
+        { "id": "pizza-shtepis", "displayNumber": "8.", "name": "Shtëpis", "ingredients": "Sos i kuq, kashkavall, përshutë, suxhuk, kërpudha", "searchTerms": ["proshutë", "shtëpisë"], "prices": [{ "variantId": "s", "cents": 400, "display": "4.00 €" }, { "variantId": "m", "cents": 500, "display": "5.00 €" }] },
+        { "id": "pizza-quattro-stagioni", "displayNumber": "9.", "name": "Quattro Stagioni", "ingredients": "Sos i kuq, kashkavall, përshutë, suxhuk, kërpudha, tuna", "searchTerms": ["proshutë", "ton"], "prices": [{ "variantId": "s", "cents": 400, "display": "4.00 €" }, { "variantId": "m", "cents": 550, "display": "5.50 €" }] },
+        { "id": "pizza-quattro-formaggi", "displayNumber": "10.", "name": "Quattro Formaggi", "ingredients": "Sos i kuq, kashkavall, katër lloje djathërash", "searchTerms": ["djathë"], "prices": [{ "variantId": "s", "cents": 400, "display": "4.00 €" }, { "variantId": "m", "cents": 550, "display": "5.50 €" }] },
+        { "id": "pizza-roma", "displayNumber": "11.", "name": "Roma", "ingredients": "Sos i kuq, kashkavall, përshutë, rukola, parmezan", "searchTerms": ["proshutë", "parmesan"], "prices": [{ "variantId": "s", "cents": 400, "display": "4.00 €" }, { "variantId": "m", "cents": 550, "display": "5.50 €" }] },
+        { "id": "pizza-polo", "displayNumber": "12.", "name": "Polo", "ingredients": "Sos i kuq, kashkavall, stek pule, brokoli, misër", "searchTerms": [], "prices": [{ "variantId": "s", "cents": 400, "display": "4.00 €" }, { "variantId": "m", "cents": 550, "display": "5.50 €" }] },
+        { "id": "pizza-oriental", "displayNumber": "13.", "name": "Oriental", "ingredients": "Sos i kuq, kashkavall, suxhuk, vezë, djathë", "searchTerms": [], "prices": [{ "variantId": "s", "cents": 400, "display": "4.00 €" }, { "variantId": "m", "cents": 550, "display": "5.50 €" }] },
+        { "id": "pizza-vegariana", "displayNumber": "14.", "name": "Vegariana", "ingredients": "Sos i kuq, kashkavall, kërpudha, speca, spinaq, brokoli, misër", "searchTerms": ["vegetariana"], "prices": [{ "variantId": "s", "cents": 350, "display": "3.50 €" }, { "variantId": "m", "cents": 500, "display": "5.00 €" }] },
+        { "id": "pizza-time", "displayNumber": "15.", "name": "Time", "ingredients": "Sos i kuq, kashkavall, përshutë, suxhuk, kërpudha, tuna, vezë", "searchTerms": ["proshutë", "ton"], "prices": [{ "variantId": "s", "cents": 400, "display": "4.00 €" }, { "variantId": "m", "cents": 500, "display": "5.00 €" }] },
+        { "id": "pizza-doner", "displayNumber": "15.", "name": "Doner", "ingredients": "Sos i kuq, kashkavall, mish doneri", "searchTerms": [], "prices": [{ "variantId": "s", "cents": 400, "display": "4.00 €" }, { "variantId": "m", "cents": 550, "display": "5.50 €" }] },
+        { "id": "pizza-kulen", "displayNumber": "17.", "name": "Kulen", "ingredients": "Sos i kuq, kashkavall, kulen (bosanski)", "searchTerms": [], "prices": [{ "variantId": "s", "cents": 300, "display": "3.00 €" }, { "variantId": "m", "cents": 450, "display": "4.50 €" }] },
+        { "id": "pizza-nutella", "displayNumber": "18.", "name": "Nutella", "ingredients": "Nutella", "searchTerms": [], "prices": [{ "variantId": "s", "cents": 350, "display": "3.50 €" }, { "variantId": "m", "cents": 500, "display": "5.00 €" }] }
+      ]
+    },
+    {
+      "id": "macaroni",
+      "title": "MACARONI",
+      "items": [
+        { "id": "macaroni-bolognese", "displayNumber": "1.", "name": "Bolognese", "ingredients": "Mish i grimë + sos i kuq", "searchTerms": [], "prices": [{ "variantId": null, "cents": 350, "display": "3.50 €" }] },
+        { "id": "macaroni-gallo", "displayNumber": "2.", "name": "Gallo", "ingredients": "Stek, brokoli, sos i bardhë", "searchTerms": [], "prices": [{ "variantId": null, "cents": 400, "display": "4.00 €" }] },
+        { "id": "macaroni-carbonara", "displayNumber": "3.", "name": "Carbonara", "ingredients": "Proshutë, vezë, parmesan, sos i bardhë", "searchTerms": ["përshutë", "parmezan"], "prices": [{ "variantId": null, "cents": 350, "display": "3.50 €" }] },
+        { "id": "macaroni-tuna", "displayNumber": "4.", "name": "Tuna", "ingredients": "Ton, sos i kuq", "searchTerms": [], "prices": [{ "variantId": null, "cents": 350, "display": "3.50 €" }] }
+      ]
+    },
+    {
+      "id": "sandwich",
+      "title": "SANDWICH",
+      "items": [
+        { "id": "sandwich-pul", "displayNumber": null, "name": "Pul kashkavall", "ingredients": null, "searchTerms": ["pule"], "prices": [{ "variantId": null, "cents": 250, "display": "2.50 €" }] },
+        { "id": "sandwich-proshute", "displayNumber": null, "name": "Proshutë kashkavall", "ingredients": null, "searchTerms": ["përshutë"], "prices": [{ "variantId": null, "cents": 200, "display": "2.00 €" }] },
+        { "id": "sandwich-suxhuk", "displayNumber": null, "name": "Suxhuk kashkavall", "ingredients": null, "searchTerms": [], "prices": [{ "variantId": null, "cents": 200, "display": "2.00 €" }] },
+        { "id": "sandwich-tuna", "displayNumber": null, "name": "Tuna kashkavall", "ingredients": null, "searchTerms": ["ton"], "prices": [{ "variantId": null, "cents": 200, "display": "2.00 €" }] }
+      ]
+    },
+    {
+      "id": "tost",
+      "title": "TOST",
+      "items": [
+        { "id": "tost-sallam", "displayNumber": "1", "name": "Sallam, kashkavall", "ingredients": null, "searchTerms": ["salam"], "prices": [{ "variantId": null, "cents": 100, "display": "1.00 €" }] },
+        { "id": "tost-suxhuk", "displayNumber": "2", "name": "Suxhuk, kashkavall", "ingredients": null, "searchTerms": [], "prices": [{ "variantId": null, "cents": 150, "display": "1.50 €" }] },
+        { "id": "tost-proshut", "displayNumber": "3", "name": "Proshut, kashkavall", "ingredients": null, "searchTerms": ["proshutë", "përshutë"], "prices": [{ "variantId": null, "cents": 150, "display": "1.50 €" }] },
+        { "id": "tost-tuna", "displayNumber": "4", "name": "Tuna, kashkavall", "ingredients": null, "searchTerms": ["ton"], "prices": [{ "variantId": null, "cents": 150, "display": "1.50 €" }] },
+        { "id": "tost-mix", "displayNumber": "5", "name": "Mix", "ingredients": null, "searchTerms": [], "prices": [{ "variantId": null, "cents": 200, "display": "2.00 €" }] }
+      ]
+    },
+    {
+      "id": "pijet",
+      "title": "PIJET",
+      "items": [
+        { "id": "pije-coca-cola", "displayNumber": null, "name": "Coca-Cola", "ingredients": null, "searchTerms": [], "prices": [{ "variantId": null, "cents": 100, "display": "1.00 €" }] },
+        { "id": "pije-fanta", "displayNumber": null, "name": "Fanta", "ingredients": null, "searchTerms": [], "prices": [{ "variantId": null, "cents": 100, "display": "1.00 €" }] },
+        { "id": "pije-schweppes", "displayNumber": null, "name": "Schweppes", "ingredients": null, "searchTerms": [], "prices": [{ "variantId": null, "cents": 100, "display": "1.00 €" }] },
+        { "id": "pije-boronice", "displayNumber": null, "name": "Boronicë", "ingredients": null, "searchTerms": [], "prices": [{ "variantId": null, "cents": 50, "display": "0.50 €" }] },
+        { "id": "pije-uje", "displayNumber": null, "name": "Ujë", "ingredients": null, "searchTerms": [], "prices": [{ "variantId": null, "cents": 50, "display": "0.50 €" }] }
+      ]
+    }
+  ]
+}
