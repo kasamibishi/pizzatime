@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="sq">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#111111">
+  <meta name="description" content="PIZZA TIME 321. Shija që na bashkon! DERGESA FALAS: 048 401 206.">
+  <title>PIZZA TIME 321 | Menu</title>
+  <link rel="icon" type="image/png" href="assets/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Barlow+Condensed:wght@600;700&family=Caveat:wght@700&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="css/design-tokens.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <svg class="sprite" aria-hidden="true">
+    <symbol id="icon-phone" viewBox="0 0 24 24">
+      <path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2.1z"/>
+    </symbol>
+    <symbol id="icon-search" viewBox="0 0 24 24">
+      <circle cx="11" cy="11" r="7"/>
+      <path d="m20 20-4-4"/>
+    </symbol>
+    <symbol id="icon-close" viewBox="0 0 24 24">
+      <path d="M6 6l12 12M18 6 6 18"/>
+    </symbol>
+  </svg>
+
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <img class="emblem" src="assets/logo.png" width="774" height="769" alt="Emblema e Pizza Time 321">
+      <div class="masthead-title">
+        <h1 class="wordmark">PIZZA TIME 321</h1>
+        <p class="script">Shija që na bashkon!</p>
+      </div>
+      <a class="call-cta" href="tel:048401206">
+        <svg class="icon" aria-hidden="true" stroke-width="2"><use href="#icon-phone"/></svg>
+        <span class="call-cta-text">
+          <span class="call-cta-label">DERGESA FALAS</span>
+          <span class="call-cta-number">048 401 206</span>
+        </span>
+      </a>
+    </div>
+  </header>
+
+  <nav class="category-nav" id="category-nav" aria-label="Kategoritë">
+    <div class="wrap category-list" id="category-list"></div>
+  </nav>
+
+  <main class="wrap">
+    <div class="search" id="search" role="search" hidden>
+      <label class="visually-hidden" for="search-input">Kërko sipas emrit ose përbërësit</label>
+      <svg class="icon search-icon" aria-hidden="true" stroke-width="2"><use href="#icon-search"/></svg>
+      <input id="search-input" type="search" placeholder="Kërko sipas emrit ose përbërësit" autocomplete="off" enterkeyhint="search" maxlength="60">
+      <button class="search-clear" id="search-clear" type="button" aria-label="Fshij kërkimin" hidden>
+        <svg class="icon" aria-hidden="true" stroke-width="2"><use href="#icon-close"/></svg>
+      </button>
+    </div>
+
+    <div id="menu"></div>
+
+    <div role="status">
+      <div class="notice" id="no-results" hidden>
+        <p>Nuk u gjet asnjë artikull.</p>
+        <button class="text-button" id="reset-search" type="button">Fshij kërkimin</button>
+      </div>
+    </div>
+
+    <div class="notice" id="load-error" role="alert" hidden>
+      <p>Menyja nuk u ngarkua. Hapeni faqen përmes një serveri lokal.</p>
+      <p><code>npx serve</code></p>
+      <p><code>python -m http.server</code></p>
+      <p><a href="tel:048401206">048 401 206</a></p>
+    </div>
+
+    <noscript>
+      <div class="notice">
+        <p>Menyja nuk u ngarkua.</p>
+        <p><a href="tel:048401206">048 401 206</a></p>
+      </div>
+    </noscript>
+  </main>
+
+  <footer class="wrap footer">
+    <p class="script">Porosit tani!</p>
+    <a class="call-cta" href="tel:048401206">
+      <svg class="icon" aria-hidden="true" stroke-width="2"><use href="#icon-phone"/></svg>
+      <span class="call-cta-text">
+        <span class="call-cta-label">DERGESA FALAS</span>
+        <span class="call-cta-number">048 401 206</span>
+      </span>
+    </a>
+  </footer>
+
+  <a class="call-bar" href="tel:048401206">
+    <svg class="icon" aria-hidden="true" stroke-width="2"><use href="#icon-phone"/></svg>
+    <span>DERGESA FALAS • 048 401 206</span>
+  </a>
+</body>
+</html>
